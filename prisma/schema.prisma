@@ -1,0 +1,23 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Scenario {
+  id             String   @id @default(cuid())
+  name           String
+  users          Int
+  storageGB      Float
+  dataOutGB      Float
+  needsOSControl Boolean  @default(false)
+  onCampus       Boolean  @default(false)
+  trafficCurve   Json
+  recommendation Json
+  createdAt      DateTime @default(now())
+
+  @@index([createdAt])
+}

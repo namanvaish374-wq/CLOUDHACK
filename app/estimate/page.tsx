@@ -1,0 +1,3 @@
+import { AppShell } from "@/components/app-shell";
+import { EstimateForm } from "@/features/estimate/estimate-form";
+export default function EstimatePage() { return <AppShell><div className="mx-auto max-w-5xl"><div className="animate-in mb-7"><p className="text-xs font-bold uppercase tracking-[.16em] text-indigo-500">Workload planner</p><h1 className="mt-2 text-3xl font-extrabold tracking-tight">Build a cloud estimate</h1><p className="mt-2 max-w-xl text-sm leading-6 text-slate-500">Describe your workload and traffic shape. CloudWise will compare costs and recommend a service model.</p></div><EstimateForm/></div></AppShell>; }

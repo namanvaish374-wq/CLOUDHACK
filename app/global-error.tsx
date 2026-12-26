@@ -1,0 +1,4 @@
+"use client";
+import Link from "next/link";
+import "./globals.css";
+export default function GlobalError({ reset }: { error: Error & { digest?: string }; reset: () => void }) { return <html lang="en"><body><main className="grid min-h-screen place-items-center bg-slate-50 px-6 font-sans text-slate-900"><div className="max-w-sm text-center"><p className="text-xs font-bold uppercase tracking-widest text-indigo-500">CloudWise</p><h1 className="mt-3 text-2xl font-extrabold">We hit a cloud snag.</h1><p className="mt-2 text-sm text-slate-500">The application could not start this view. Try again or return to the dashboard.</p><div className="mt-5 flex justify-center gap-2"><button onClick={reset} className="rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white">Try again</button><Link href="/dashboard" className="rounded-xl border border-slate-200 px-4 py-2.5 text-sm font-semibold">Dashboard</Link></div></div></main></body></html>; }
